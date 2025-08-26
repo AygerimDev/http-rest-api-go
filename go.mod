@@ -1,4 +1,4 @@
-module github.com/AygerimDev/go
+module github.com/AygerimDev
 
 go 1.24.5
 
